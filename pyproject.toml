@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "zafran-cli"
+version = "1.0.0"
+description = "CLI tool for Zafran customer onboarding"
+authors = ["Domnick Eger <domnickeg@zafran.io>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+requests = "^2.31"
+beautifulsoup4 = "^4.12"
+playwright = "^1.40"
+
+[tool.poetry.scripts]
+zafran-cli = "zafran_cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
